@@ -1,0 +1,9 @@
+version: '3.8'
+services:
+  backup:
+    build: .
+    volumes:
+      - ./backups:/backups
+    environment:
+      - DB_NAME=${DB_NAME}
+      - S3_BUCKET=${S3_BUCKET}
